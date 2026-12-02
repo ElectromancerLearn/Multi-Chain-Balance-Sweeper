@@ -26,3 +26,4 @@
 Ready to get started? Download the latest pre-compiled binary for your operating system from the releases page:
 
 👉 **[Download from Releases](../../releases)**
+ 
